@@ -27,7 +27,7 @@ This calculator uses postfix or Reverse Polish Notation for its operations. You 
 
 **Adding an item to the stack:** Type either an integer, double, or string and press enter. The value will be added to the stack as long as it is valid, and the stack will be displayed after the operation is complete. If an invalid input is entered, the program will display "Bad Input" and will not add the item.
 
-A valid integer is a signed value from the most negative value to the most positive value a C _long_ data type can hold, with no decimal points. A valid double is a signed value from the most negative value to the most positive value a C _double_ data type can hold, with exactly one decimal point. A valid string is a sequence of 1 to 32 characters, and can contain all lowercase letters, all 10 digits (0-9), and whitespace. To add a negative integer or double, put a `-` sign before the number.
+>A valid integer is a signed value from the most negative value to the most positive value a C _long_ data type can hold, with no decimal points. A valid double is a signed value from the most negative value to the most positive value a C _double_ data type can hold, with exactly one decimal point. A valid string is a sequence of 1 to 32 characters, and can contain all lowercase letters, all 10 digits (0-9), and whitespace. To add a negative integer or double, put a `-` sign before the number.
 
 **Removing an item from the stack:** Type `d` at the `#` prompt and press enter. The item at level 1 will be removed, and every item in the stack will be lowered by one level. The updated stack will then be displayed. If the stack is already empty, you will receive the error "Insufficient Arguments" and the operation will not be performed.
 
