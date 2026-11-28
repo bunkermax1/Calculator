@@ -1,6 +1,11 @@
 # Calculator
-A calculator program I made in CS274 at Oregon State University. All citations for externally used code are present inside prog5.c.
+A calculator program I made in CS274 at Oregon State University, programmed in C. All citations for externally used code are present inside prog5.c. Any AI tools were used only as guides for implementing specific C operations as allowed by the Fall 2026 CS274 Artificial Intelligence Chatbot policy:
 
+>You ARE allowed to use AI chatbots for small snippets of code, as you would by using online reference like Reddit or a language-specific website that helps engineers understand how to implement certain tasks in different programming languages.
+
+No AI code was directly copied/pasted into the program, and any code inspired by AI generated solutions was modified for use by this program and its functionality verified by me.
+
+## Compiling and running the program
 Download the file prog5.c. To run, open a terminal window and compile the program using gcc with the following syntax:
 
 `gcc -o [filename] [prog5.c location]`
