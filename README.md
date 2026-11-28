@@ -19,7 +19,7 @@ The compiled program will be called _calc_ and saved into the same directory as 
 
 This program features a first-in-first-out five-level stack that it uses to store integers (longs), floating points (doubles), and strings. The stack is implemented as a singly linked list, and it will be displayed to the user after an operation is performed. Items get inserted and removed from the stack at level 1. Once the stack is filled and another item is added to the stack, the item at the top (level 5) will be deleted to make room for the next addition.
 
-To run the program, type the complete filepath to the compiled program, or if you are already in the directory where it is stored, just type its filename (the name you gave it in gcc) and press enter. You will be presented with a `#` prompt. Refer to the list of supported operations below.
+To run the program, type the complete filepath to the compiled program, or if you are already in the directory where it is stored, just type its filename (the name you gave it when compiling) and press enter. You will be presented with a `#` prompt. Refer to the list of supported operations below.
 
 ## Operations
 
