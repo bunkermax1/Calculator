@@ -1,5 +1,5 @@
 # Calculator
-A calculator program I made in a class at Oregon State University, programmed in C. All citations for externally used code are present inside prog5.c. Any AI tools were used only as guides for implementing specific C operations as allowed by the class Artificial Intelligence Chatbot policy:
+A calculator program I designed in a class at Oregon State University, programmed in C. All citations for externally used code are present inside prog5.c. Any AI tools were used only as guides for implementing specific C operations as allowed by the class Artificial Intelligence Chatbot policy:
 
 >You ARE allowed to use AI chatbots for small snippets of code, as you would by using online reference like Reddit or a language-specific website that helps engineers understand how to implement certain tasks in different programming languages.
 
