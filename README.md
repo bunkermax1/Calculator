@@ -1,5 +1,5 @@
 # Calculator
-A calculator program I designed in a class at Oregon State University, programmed in C. All citations for externally used code are present inside prog5.c. Any AI tools were used only as guides for implementing specific C operations as allowed by the class Artificial Intelligence Chatbot policy:
+A calculator program I designed in CS274 at Oregon State University, programmed in C. All citations for externally used code are present inside prog5.c. Any AI tools were used only as guides for implementing specific C operations as allowed by the class Artificial Intelligence Chatbot policy:
 
 >You ARE allowed to use AI chatbots for small snippets of code, as you would by using online reference like Reddit or a language-specific website that helps engineers understand how to implement certain tasks in different programming languages.
 
@@ -8,16 +8,16 @@ No AI code was directly copied/pasted into the program, and any code inspired by
 ## Compiling and running the program
 Download the file prog5.c. To run, open a terminal window and compile the program using gcc with the following syntax:
 
-`gcc -o [filename] [prog5.c location]`
+`gcc -o [filename] [c file location]`
 
-where _filename_ is the name you give the compiled program and _prog5.c location_ is where prog5.c is stored.
+where _filename_ is the name you give the compiled program and _c file location_ is where prog5.c is stored.
 For example, if you want to name the compiled program _calc_ and the prog5.c file is stored in your downloads folder, which is usually a subfolder of your home directory, you would type:
 
 `gcc -o calc ~/Downloads/prog5.c`
 
 The compiled program will be called _calc_ and saved into the same directory as prog5.c using this syntax.
 
-This program features a first-in-first-out five-level stack that it uses to store integers (longs), floating points (doubles), and strings. The stack is implemented as a singly linked list, and it will be displayed to the user after an operation is performed. Items get inserted and removed from the stack at level 1. Once the stack is filled and another item is added to the stack, the item at the top (level 5) will be deleted to make room for the next addition.
+This program uses a five-level FIFO stack to store integers (longs), floating points (doubles), and strings. The stack is implemented as a singly linked list, and it will be displayed to the user after an operation is performed. Items get inserted and removed from the stack at level 1. Once the stack is filled and another item is added to the stack, the item at the top (level 5) will be deleted to make room for the next addition.
 
 To run the program, type the complete filepath to the compiled program, or if you are already in the directory where it is stored, just type its filename (the name you gave it when compiling) and press enter. You will be presented with a `#` prompt. Refer to the list of supported operations below.
 
