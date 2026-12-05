@@ -51,7 +51,7 @@ Then performing a roll will result in
 ```
 3: badger
 2: 69420
-1: 5.6`
+1: 5.6
 ```
 
 If there is only one item on the stack, performing a roll will have no effect. If the stack is empty, you will receive the error "Insufficient Arguments" and the operation will not be performed.
